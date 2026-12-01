@@ -37,7 +37,7 @@ jobs:
           cd neon-coast-android
           godot --headless --editor --path . --import
           mkdir -p build
-          godot --headless --path . --export-release Android build/NEON_COAST.apk
+          godot --headless --path . --export-debug Android build/NEON_COAST.apk
       - uses: actions/upload-artifact@v4
         with:
           name: NEON-COAST-Android-APK
